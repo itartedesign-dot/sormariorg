@@ -293,6 +293,13 @@ header.nav{
 .agri-brands{ display:flex; justify-content:center; align-items:flex-end; gap:12px; margin-top:26px; width:min(780px, calc(100vw - 32px)); }
 .agri-brands img{ width:252px; max-width:32%; height:auto; }
 @media (max-width:700px){ .agri-logo{ width:186px; } .agri-brands{ gap:12px; } .agri-brands img{ width:31%; } }
+/* SEZIONE: AUGURI DI BUONE FESTE — fondo nero, immagine al centro, augurio sotto */
+.holidays-wrap{ max-width:1100px; display:flex; flex-direction:column; align-items:center; text-align:center; }
+.holidays-img{ width:min(1000px,100%); height:auto; border:1px solid rgba(201,166,104,.3); box-shadow:0 30px 70px rgba(0,0,0,.6); margin-bottom:44px; }
+.holidays-wrap .kicker{ justify-content:center; }
+.holidays-wrap h2{ font-size:clamp(1.7rem,3.6vw,2.6rem); margin-bottom:18px; }
+.holidays-wrap p{ max-width:680px; color:rgba(239,231,214,.82); }
+.holidays-wrap p.holidays-sign{ margin-top:18px; font-family:var(--serif); font-style:italic; font-size:1.25rem; color:var(--gold-pale); }
 /* SEZIONE: MERCHANDISING — logo, video, catalogo sfogliabile, scarica PDF */
 .merch-wrap{ display:flex; flex-direction:column; align-items:center; gap:44px; }
 .merch-logo{ width:min(300px, 70%); height:auto; filter:drop-shadow(0 18px 36px rgba(0,0,0,.18)); }
@@ -570,6 +577,18 @@ mark.search-hit.fade-out{ background:transparent; color:inherit; padding:0; }
   </div>
 </section>
 <!-- FINE SEZIONE: SORMARI AGRICULTURE LTD -->
+
+<!-- INIZIO SEZIONE: AUGURI DI BUONE FESTE (fondo nero) -->
+<section class="section dark" id="holidays">
+  <div class="wrap holidays-wrap">
+    <img class="holidays-img" src="holidays_2026.webp" alt="Happy Holidays from Sormarí" width="1672" height="941" loading="lazy">
+    <div class="i18n kicker" data-en="Season&#x27;s Greetings" data-el="Ευχές">Season&#x27;s Greetings</div>
+    <h2 class="i18n" data-en="Merry Christmas and a Happy New Year" data-el="Καλά Χριστούγεννα και Ευτυχισμένο το Νέο Έτος">Merry Christmas and a Happy New Year</h2>
+    <p class="i18n" data-en="May these holidays bring you warmth, good company and a glass of something special. Thank you for sharing this year with us: we raise our glass to you, and look forward to a new year full of new harvests." data-el="Ευχόμαστε αυτές οι γιορτές να σας φέρουν ζεστασιά, καλή παρέα και ένα ποτήρι από κάτι ξεχωριστό. Σας ευχαριστούμε που μοιραστήκατε αυτή τη χρονιά μαζί μας: υψώνουμε το ποτήρι μας για εσάς και περιμένουμε με χαρά μια νέα χρονιά γεμάτη νέες σοδειές.">May these holidays bring you warmth, good company and a glass of something special. Thank you for sharing this year with us: we raise our glass to you, and look forward to a new year full of new harvests.</p>
+    <p class="i18n holidays-sign" data-en="With warm wishes, the Sormarí team" data-el="Με θερμές ευχές, η ομάδα της Sormarí">With warm wishes, the Sormarí team</p>
+  </div>
+</section>
+<!-- FINE SEZIONE: AUGURI DI BUONE FESTE -->
 
 <!-- INIZIO SEZIONE: CHI SIAMO (ABOUT) -->
 <section class="section alt" id="about">
@@ -1435,6 +1454,7 @@ document.getElementById('cfSendBtn').addEventListener('click', ()=>{
 const SEARCH_SECTIONS = [
   {id:'home', label:{en:'Home',el:'Αρχική'}},
   {id:'agriculture', label:{en:'Sormarí Agriculture Ltd',el:'Sormarí Agriculture Ltd'}},
+  {id:'holidays', label:{en:'Season\'s Greetings',el:'Ευχές'}},
   {id:'about', label:{en:'About',el:'Σχετικά'}},
   {id:'philosophy', label:{en:'Winemaking Philosophy',el:'Φιλοσοφία Οινοποίησης'}},
   {id:'projects', label:{en:'Projects',el:'Έργα'}},
